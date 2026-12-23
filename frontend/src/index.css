@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background-color: #f4f6fa;
+    color: #0f172a;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  .fo-card {
+    @apply rounded-xl border border-slate-200/80 bg-white shadow-card;
+  }
+  .fo-input {
+    @apply rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-800 outline-none transition focus:border-topaz-500 focus:ring-2 focus:ring-topaz-500/20;
+  }
+  .fo-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-topaz-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-topaz-600 focus:outline-none focus:ring-2 focus:ring-topaz-500/30 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .fo-btn-navy {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-navy-800 px-4 py-2 text-sm font-semibold text-white transition hover:bg-navy-700 focus:outline-none focus:ring-2 focus:ring-navy-800/30 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .fo-btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-sm font-medium text-slate-700 transition hover:border-topaz-300 hover:bg-topaz-50/40 hover:text-navy-800 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+}
+
+/* Crisp custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
