@@ -1,3 +1,4 @@
+
 # FirstOption Sales Intelligence Dashboard
 
 An enterprise web-based sales analytics and reporting platform built for **FirstOption Solar Energy Company**.
@@ -88,3 +89,6 @@ pytest -v
 ```
 
 See [DEPLOYMENT.md](./DEPLOYMENT.md) for GitHub and Render production deployment instructions.
+
+# firstoption-2026-sales-analytics
+FirstOption Solar 2026 Sales Analytics Dashboard – A multi-branch reporting and business intelligence platform for monitoring sales performance, revenue, customers, products, and branch-level performance across Lagos, Abuja, Ibadan, and Port Harcourt.
